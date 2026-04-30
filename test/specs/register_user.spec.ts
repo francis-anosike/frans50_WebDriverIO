@@ -11,7 +11,7 @@ describe("autoexercise", () => {
         await $('//input[@name="name"]').setValue('frans');
         await $('//input[@data-qa="signup-email"]').setValue('frans@gmail.com');
         await $('//button[@data-qa="signup-button"]').click();
-        await browser.pause(3000);
+        await browser.pause(1000);
 
         await expect ($('//p[text()="Email Address already exist!"]')).toBeDisplayed();
         await browser.pause(3000);

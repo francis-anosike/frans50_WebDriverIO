@@ -7,7 +7,7 @@ describe("autoexercise", () =>{
         await expect ($('//h2[text()="Login to your account"]') ).toBeDisplayed();
         await browser.maximizeWindow();
 
-        await $('//input[@data-qa="login-email"]').setValue('frans@gmail.com');
+        await $('//input[@data-qa="login-email"]').setValue('frand@gmail.com');
         await $('//input[@data-qa="login-password"]').setValue('4321');
         await $('//button[@data-qa="login-button"]').click();
         await browser.pause(3000);

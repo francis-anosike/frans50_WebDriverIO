@@ -127,6 +127,9 @@ class SignUpPage {
     await this.loginLink.click()
     }
 
+    async VerifyNewUserSignup(){
+    await expect (this.NewUserSignup).toBeDisplayed()
+    }
 
     async SignUpFormDisplay (name: string, email: string){
         await this.InputName.setValue(name)

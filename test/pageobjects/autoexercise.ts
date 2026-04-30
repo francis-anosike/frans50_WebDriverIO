@@ -94,7 +94,7 @@ class SignupPage {
         await browser.maximizeWindow();
     }
 
-    async clickLoginBu() {
+    async loginlink() {
         await this.loginLink.click();
     }
 

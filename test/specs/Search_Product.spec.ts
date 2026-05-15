@@ -16,15 +16,5 @@ describe("autoexercise_search_Product", () =>{
     await browser.pause(3000);
 
 
-
-
-
-
-
-
-
-
-
-
     }) 
 })
